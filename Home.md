@@ -1,1 +1,1 @@
-Welcome to the themelia wiki!
+Welcome to the Themelia wiki!
